@@ -1,0 +1,31 @@
+{
+  "blogs": [
+    {
+      "id": "1",
+      "title": "Getting Started with React Query",
+      "categories": ["React", "Tutorial", "TypeScript"],
+      "description": "Learn how to manage server state efficiently with React Query in your React applications",
+      "coverImage": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800&h=400&fit=crop",
+      "content": "React Query is a powerful library for managing server state in React applications. It provides hooks for fetching, caching, and updating data with minimal configuration.\n\nIn this tutorial, we'll explore the core concepts and best practices for using React Query effectively.\n\nKey Features:\n- Automatic caching and background updates\n- Optimistic updates\n- Pagination and infinite scroll support\n- Request deduplication\n- TypeScript support\n\nBy the end of this guide, you'll understand how to implement efficient data fetching patterns in your React applications.",
+      "createdAt": "2025-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "2",
+      "title": "Building Modern UIs with Tailwind CSS",
+      "categories": ["CSS", "Design", "Frontend"],
+      "description": "Discover how to create beautiful, responsive user interfaces using Tailwind CSS utility classes",
+      "coverImage": "https://images.unsplash.com/photo-1507721999472-8ed4421c4af2?w=800&h=400&fit=crop",
+      "content": "Tailwind CSS has revolutionized the way we build user interfaces. Instead of writing custom CSS, you compose designs using utility classes directly in your markup.\n\nBenefits of Tailwind:\n- Rapid development with pre-built utilities\n- Consistent design system\n- Responsive design made easy\n- Small bundle sizes in production\n- Highly customizable\n\nThis approach leads to faster development times and more maintainable code. Let's dive into some practical examples and best practices.",
+      "createdAt": "2025-01-14T14:30:00.000Z"
+    },
+    {
+      "id": "3",
+      "title": "TypeScript Best Practices for 2025",
+      "categories": ["TypeScript", "Best Practices", "Development"],
+      "description": "Master TypeScript with these essential best practices and patterns for modern web development",
+      "coverImage": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=800&h=400&fit=crop",
+      "content": "TypeScript continues to be the go-to choice for building scalable JavaScript applications. Here are the best practices you should follow in 2025.\n\n1. Use strict mode for better type safety\n2. Leverage utility types (Partial, Pick, Omit)\n3. Create custom type guards\n4. Use const assertions for literal types\n5. Implement discriminated unions\n6. Avoid 'any' type when possible\n\nFollowing these practices will help you write more maintainable and bug-free code.",
+      "createdAt": "2025-01-13T09:15:00.000Z"
+    }
+  ]
+}
